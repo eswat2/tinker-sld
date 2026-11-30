@@ -46,8 +46,8 @@ importers:
         specifier: 0.8.1
         version: 0.8.1(prettier@3.10.1)
       proto-tailwindcss-clrs:
-        specifier: 0.0.587
-        version: 0.0.587
+        specifier: 0.0.588
+        version: 0.0.588
       tailwindcss:
         specifier: 4.3.5
         version: 4.3.5
@@ -579,8 +579,8 @@ packages:
     resolution: {integrity: sha512-WkUDrojuJs0xkgGf2udWxa3yGBRxPtxUkB79i6aCZLRgc7PM8fZe9TosfPDcvEpQZbuFASnHYmRLBLUbmLOIIA==}
     engines: {node: '>= 12.0.0'}
 
-  lru-cache@11.5.3:
-    resolution: {integrity: sha512-U4N8FgzmWxc8k1VH8Kr6lQg18U7Fjvby6wXHVRX/ZZ7IwWbRMgrRbP0Wrb5q5NVinryp4SQampHKdvtecItxUg==}
+  lru-cache@11.5.4:
+    resolution: {integrity: sha512-B8nJCTi8JuSaDBg0tBdnImV6j5O2CXaqKfdj24ZTCFbyivN8KZ2Z+RL3aHjwJAfLutD9cNnObG4SIgW4gMufiw==}
     engines: {node: 20 || >=22}
 
   magic-string@0.30.21:
@@ -705,8 +705,8 @@ packages:
     engines: {node: '>=14'}
     hasBin: true
 
-  proto-tailwindcss-clrs@0.0.587:
-    resolution: {integrity: sha512-jxDVZDD7DabrsBB7UANftJMc7vAUFgXFpeScYk4qWwx4NgZ241dXAsz1JbjKFfJbbDmrYu4fJPyYy30sOMHvLg==}
+  proto-tailwindcss-clrs@0.0.588:
+    resolution: {integrity: sha512-ipwvjNRkQIa510Q72hsAcOAfGfmKjzlC+dSTAK6/ouo5AnWELPJvl6PWcmQn2bLlwGOWFRdMTgFl8sxbBGeqnw==}
     engines: {node: '>=18'}
 
   punycode@2.3.1:
@@ -1346,7 +1346,7 @@ snapshots:
       decimal.js: 10.6.0
       html-encoding-sniffer: 7.0.0
       is-potential-custom-element-name: 1.0.1
-      lru-cache: 11.5.3
+      lru-cache: 11.5.4
       parse5: 8.1.1
       parse5-parser-stream: 8.1.1
       saxes: 6.0.0
@@ -1413,7 +1413,7 @@ snapshots:
       lightningcss-win32-arm64-msvc: 1.33.0
       lightningcss-win32-x64-msvc: 1.33.0
 
-  lru-cache@11.5.3: {}
+  lru-cache@11.5.4: {}
 
   magic-string@0.30.21:
     dependencies:
@@ -1472,7 +1472,7 @@ snapshots:
 
   prettier@3.10.1: {}
 
-  proto-tailwindcss-clrs@0.0.587: {}
+  proto-tailwindcss-clrs@0.0.588: {}
 
   punycode@2.3.1: {}
 
