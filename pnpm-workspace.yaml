@@ -8,6 +8,5 @@ allowBuilds:
   'proto-tailwindcss-clrs': true
 
 minimumReleaseAgeExclude:
-  - '@solidjs/signals@2.0.5'
-  - '@solidjs/web@2.0.5'
-  - solid-js@2.0.5
+  - proto-tailwindcss-clrs@0.0.592
+  - vite@8.4.2
