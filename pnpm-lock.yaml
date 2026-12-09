@@ -46,8 +46,8 @@ importers:
         specifier: 0.8.1
         version: 0.8.1(prettier@3.10.2)
       proto-tailwindcss-clrs:
-        specifier: 0.0.592
-        version: 0.0.592
+        specifier: 0.0.593
+        version: 0.0.593
       tailwindcss:
         specifier: 4.3.5
         version: 4.3.5
@@ -331,8 +331,8 @@ packages:
     peerDependencies:
       postcss: ^8.1.0
 
-  baseline-browser-mapping@2.11.42:
-    resolution: {integrity: sha512-zZavzWoNo65+3gcv5AQetEgQ86Rbsge3QPe3wjQFjl1D4/mYzqreOR6DkE0SMMBqYr95w0mLi+69+V0SSeOStQ==}
+  baseline-browser-mapping@2.11.43:
+    resolution: {integrity: sha512-eIcauK+vxL4+QPckplIkzxBlJtVec3UlcoOQJIDr43rq+SmUTdfw/qzGx7MqjBYoE5VbwyZU4QYP7qlm9wI+9w==}
     engines: {node: '>=6.0.0'}
     hasBin: true
 
@@ -414,8 +414,8 @@ packages:
   easing-functions@1.3.0:
     resolution: {integrity: sha512-uA6jSE900PXdjQ5TYOcHgqS26lbe7kr5gUQvufQ5clmjqQN5GiSIzK9bbL0kT18iWw7ymHEVXiUkmIe1Shb2bA==}
 
-  electron-to-chromium@1.5.501:
-    resolution: {integrity: sha512-UVcdnFm1UW3UZBBL/Nsi7mLqdxGqUbzW0rO0WsdEqwJr4vnFWrs93MBig2neS0TnQ5MUCwg3y91FhM/+oZE4hg==}
+  electron-to-chromium@1.5.502:
+    resolution: {integrity: sha512-mqv/yBd8LSKEYWH0Nbn4LvRLsb6AKTo/0EaUYQDG8Jv+UF5e94eHNka+gpf8IBQbftXiYe3l/yEn9mBCcN4X5w==}
 
   emoji-regex@10.6.0:
     resolution: {integrity: sha512-toUI84YS5YmxW219erniWD0CIVOo46xGKColeNQRgOzDorgBi1v4D71/OFzgD9GO2UGKIv1C3Sp8DAn0+j5w7A==}
@@ -705,8 +705,8 @@ packages:
     engines: {node: '>=14'}
     hasBin: true
 
-  proto-tailwindcss-clrs@0.0.592:
-    resolution: {integrity: sha512-3rpY/0UivruaVwxgBMA+yOcWTixjQAfP5IduMwOv1hy3z416hKWG01eucD9Jjso568+Qy49XcB58XMRXTlsw+Q==}
+  proto-tailwindcss-clrs@0.0.593:
+    resolution: {integrity: sha512-/hbC4fSIUKt76Yi4dSIe2GjX5A0bJQg3OfVBc0ed2ouiL952u+owd0PqsbsZ1ENjab0GSrHiZQiYwDYIVB9hJw==}
     engines: {node: '>=18'}
 
   punycode@2.3.1:
@@ -735,14 +735,14 @@ packages:
     resolution: {integrity: sha512-xAg7SOnEhrm5zI3puOOKyy1OMcMlIJZYNJY7xLBwSze0UjhPLnWfj2GF2EpT0jmzaJKIWKHLsaSSajf35bcYnA==}
     engines: {node: '>=v12.22.7'}
 
-  seroval-plugins@1.8.1:
-    resolution: {integrity: sha512-4sKSORDRE0pGQdOzaJidLHCHfAR1vQy4LgUe88Q3osb5pF/vbrrTnkSh6cJtjsoAFB6du+OeGzuiFiAz0hgGjg==}
+  seroval-plugins@1.9.0:
+    resolution: {integrity: sha512-ddtf+2TXibqr8vjqbRCgszdiXrP8Zj1J6Xp+oyJHSIAv2ug66FCjBlJfjYYZEs3UUn9J4QuKxlGMpaFS9+YsEg==}
     engines: {node: '>=20'}
     peerDependencies:
       seroval: ^1.8.0
 
-  seroval@1.8.6:
-    resolution: {integrity: sha512-3Eo3cKHwpFN79pdFGzs3mCTJqfxfFRsqEQfv0iSywXP1++re8LCJqMdlmg5NYLQudyRhQwnPCx8guSRCQUci7g==}
+  seroval@1.9.0:
+    resolution: {integrity: sha512-i/AC8EzI3LzDwAsFSZagNXviWzaOu3WXm9s740209cC1QMURLgfu0FCDhzgY2M6IExuMgjBJJDvd9IxLL5BSiA==}
     engines: {node: '>=20'}
 
   shell-quote@1.12.0:
@@ -1145,8 +1145,8 @@ snapshots:
   '@solidjs/web@2.0.5(solid-js@2.0.5)':
     dependencies:
       csstype: 3.2.4
-      seroval: 1.8.6
-      seroval-plugins: 1.8.1(seroval@1.8.6)
+      seroval: 1.9.0
+      seroval-plugins: 1.9.0(seroval@1.9.0)
       solid-js: 2.0.5
 
   '@tybys/wasm-util@0.10.5':
@@ -1191,7 +1191,7 @@ snapshots:
       postcss: 8.5.34
       postcss-value-parser: 4.2.0
 
-  baseline-browser-mapping@2.11.42: {}
+  baseline-browser-mapping@2.11.43: {}
 
   bcp-47-match@2.0.3: {}
 
@@ -1213,9 +1213,9 @@ snapshots:
 
   browserslist@4.29.6:
     dependencies:
-      baseline-browser-mapping: 2.11.42
+      baseline-browser-mapping: 2.11.43
       caniuse-lite: 1.0.30001832
-      electron-to-chromium: 1.5.501
+      electron-to-chromium: 1.5.502
       node-releases: 2.0.67
       update-browserslist-db: 1.4.0(browserslist@4.29.6)
 
@@ -1289,7 +1289,7 @@ snapshots:
 
   easing-functions@1.3.0: {}
 
-  electron-to-chromium@1.5.501: {}
+  electron-to-chromium@1.5.502: {}
 
   emoji-regex@10.6.0: {}
 
@@ -1476,7 +1476,7 @@ snapshots:
 
   prettier@3.10.2: {}
 
-  proto-tailwindcss-clrs@0.0.592: {}
+  proto-tailwindcss-clrs@0.0.593: {}
 
   punycode@2.3.1: {}
 
@@ -1520,11 +1520,11 @@ snapshots:
     dependencies:
       xmlchars: 2.2.0
 
-  seroval-plugins@1.8.1(seroval@1.8.6):
+  seroval-plugins@1.9.0(seroval@1.9.0):
     dependencies:
-      seroval: 1.8.6
+      seroval: 1.9.0
 
-  seroval@1.8.6: {}
+  seroval@1.9.0: {}
 
   shell-quote@1.12.0: {}
 
@@ -1537,8 +1537,8 @@ snapshots:
   solid-js@2.0.5:
     dependencies:
       '@solidjs/signals': 2.0.5
-      seroval: 1.8.6
-      seroval-plugins: 1.8.1(seroval@1.8.6)
+      seroval: 1.9.0
+      seroval-plugins: 1.9.0(seroval@1.9.0)
 
   source-map-js@1.3.0: {}
 
