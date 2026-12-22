@@ -46,8 +46,8 @@ importers:
         specifier: 0.8.1
         version: 0.8.1(prettier@3.10.3)
       proto-tailwindcss-clrs:
-        specifier: 0.0.602
-        version: 0.0.602
+        specifier: 0.0.603
+        version: 0.0.603
       tailwindcss:
         specifier: 4.3.5
         version: 4.3.5
@@ -331,8 +331,8 @@ packages:
     peerDependencies:
       postcss: ^8.1.0
 
-  baseline-browser-mapping@2.11.45:
-    resolution: {integrity: sha512-jGxu1T0sEMbUclTZUWjvzFS07g157xXDJsNtift5Tj/j1anqGYRDV9YriaNBWImKyzOMvKS4VLP7azfl4D4gWQ==}
+  baseline-browser-mapping@2.11.46:
+    resolution: {integrity: sha512-Jk24mGVzPSBapc3c6BQYCfVl0utM/TSF2m45rv7N751py9N6Xyfu+gDyAXEUxxREstjLmpCgHq4ucYuQaP9BQQ==}
     engines: {node: '>=6.0.0'}
     hasBin: true
 
@@ -345,8 +345,8 @@ packages:
   between.js@0.1.2-fix.2:
     resolution: {integrity: sha512-9rkmzYDM6fW6LV99qD9cF17IjRRIQrOFKnZYuR1W2vqPGJtc9Y3UGs+UH6FJ0xqNYv0i9wRu+ZSqG6gM1xX1eg==}
 
-  browserslist@4.29.6:
-    resolution: {integrity: sha512-CmVVIQ3RVc5HxYEc9X84GvxK/C8C1wH8TlKAiO7uTxF8PDwt7r8t9Qk3J9NkMOVzX5O/HbLv3yzxZg9HPrnI9w==}
+  browserslist@4.30.0:
+    resolution: {integrity: sha512-t4ozzUM4hG9tl8A7aKwCVFmXBSbKDkYeduivsnuYQ50ZremInN4uYkxAq4AnwqLxOp03cC4cMf3Dl2VkCxOUEQ==}
     engines: {node: ^6 || ^7 || ^8 || ^9 || ^10 || ^11 || ^12 || >=13.7}
     hasBin: true
 
@@ -582,15 +582,15 @@ packages:
     resolution: {integrity: sha512-WkUDrojuJs0xkgGf2udWxa3yGBRxPtxUkB79i6aCZLRgc7PM8fZe9TosfPDcvEpQZbuFASnHYmRLBLUbmLOIIA==}
     engines: {node: '>= 12.0.0'}
 
-  lru-cache@11.6.3:
-    resolution: {integrity: sha512-bRx0MIfLd1NVOLmgnbTRw81pAj6UkXquFg2M3n6e2f8Bsw2C3Woh0gNMIgYdeZ8pbiPCEGAMBC1iy1FOjVLosg==}
+  lru-cache@11.6.4:
+    resolution: {integrity: sha512-DGhmmNO2DWLt3F78HM4TyqPfT3sFdQMOwqKvDRqdLfBPBnPeyGrXi+haxlZqTEKiyHO0RPNnlJVs5DrqvTAg+w==}
     engines: {node: 20 || >=22}
 
   magic-string@0.30.21:
     resolution: {integrity: sha512-vd2F4YUyEXKGcLHoq+TEyCjxueSeHnFxyyjNp80yg0XV4vUhnDer/lvvlqM/arB5bXQN5K2/3oinyCRyx8T2CQ==}
 
-  magic-string@1.5.1:
-    resolution: {integrity: sha512-moag5MKy0yEu7j9XCuhob2sKCCnflNEAS3hIDi1Pra8zmU+V+A2rLXYzIvibdYWyAXW6ZPhYBMcgGsweR+uEWA==}
+  magic-string@1.5.2:
+    resolution: {integrity: sha512-2qRBu+k3e4ZLm5+37y3SCuyZTKnb0wu+yl31AHzCOS18Ys4KU4KRhcVb07LEGwiU7biGuHR1Bc6bWlovOUByaA==}
 
   merge-anything@5.1.7:
     resolution: {integrity: sha512-eRtbOb1N5iyH0tkQDAoQ4Ipsp/5qSR79Dzrz8hEPxRX10RWWR/iQXdoKmBSRCThY1Fh5EhISDtpSc93fpxUniQ==}
@@ -708,8 +708,8 @@ packages:
     engines: {node: '>=14'}
     hasBin: true
 
-  proto-tailwindcss-clrs@0.0.602:
-    resolution: {integrity: sha512-v2iOgq4yhcmD3CpIAHJpXpWAAqugyq29kLnAauHKadNVpf4gKBUpc7KQusYbROjA+lmoRNC1+cps827Ml0Bjag==}
+  proto-tailwindcss-clrs@0.0.603:
+    resolution: {integrity: sha512-GvbNNFg0xV8kTfmXn3pj5UNhWd829jDjG5Eup4yo3oVObpDWgPht+hriWp5rTWuzlaR+7NJ6e4a5a02eTxBGSQ==}
     engines: {node: '>=18'}
 
   punycode@2.3.1:
@@ -744,8 +744,8 @@ packages:
     peerDependencies:
       seroval: ^1.8.0
 
-  seroval@1.8.9:
-    resolution: {integrity: sha512-W5U6u5IVd1a0unrxlSCGvo+4Tnj0bSocw/aPz3LwkQ0ReiHFyvAR6QjJI3J4eEJT/ih2U59+MFlF5wFNgvfOzA==}
+  seroval@1.9.5:
+    resolution: {integrity: sha512-oNr6ehlrUNc3AaxwYEiqWxolMnAXj4GZmQ6IlNrgfUmkMzJ6Bg2+RWcIPIfldhpYVOwkI61TJBujemAPfMsc7A==}
     engines: {node: '>=20'}
 
   shell-quote@1.12.0:
@@ -1148,8 +1148,8 @@ snapshots:
   '@solidjs/web@2.0.6(solid-js@2.0.6)':
     dependencies:
       csstype: 3.2.4
-      seroval: 1.8.9
-      seroval-plugins: 1.9.1(seroval@1.8.9)
+      seroval: 1.9.5
+      seroval-plugins: 1.9.1(seroval@1.9.5)
       solid-js: 2.0.6
 
   '@tybys/wasm-util@0.10.5':
@@ -1171,7 +1171,7 @@ snapshots:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.1.2
       estree-walker: 3.0.3
-      magic-string: 1.5.1
+      magic-string: 1.5.2
     optionalDependencies:
       vite: 8.4.5(jiti@2.7.0)(yaml@2.9.1)
 
@@ -1187,14 +1187,14 @@ snapshots:
 
   autoprefixer@10.7.1(postcss@8.5.35):
     dependencies:
-      browserslist: 4.29.6
+      browserslist: 4.30.0
       caniuse-lite: 1.0.30001835
       fraction.js: 5.3.4
       picocolors: 1.1.1
       postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
-  baseline-browser-mapping@2.11.45: {}
+  baseline-browser-mapping@2.11.46: {}
 
   bcp-47-match@3.0.0: {}
 
@@ -1214,13 +1214,13 @@ snapshots:
       raf: 3.4.1
       rollup-plugin-alias: 1.5.2
 
-  browserslist@4.29.6:
+  browserslist@4.30.0:
     dependencies:
-      baseline-browser-mapping: 2.11.45
+      baseline-browser-mapping: 2.11.46
       caniuse-lite: 1.0.30001835
       electron-to-chromium: 1.5.513
       node-releases: 2.0.70
-      update-browserslist-db: 1.4.0(browserslist@4.29.6)
+      update-browserslist-db: 1.4.0(browserslist@4.30.0)
 
   bumpp@12.3.0:
     dependencies:
@@ -1356,7 +1356,7 @@ snapshots:
       decimal.js: 10.6.0
       html-encoding-sniffer: 7.0.0
       is-potential-custom-element-name: 1.0.1
-      lru-cache: 11.6.3
+      lru-cache: 11.6.4
       parse5: 8.1.1
       parse5-parser-stream: 8.1.1
       saxes: 6.0.0
@@ -1423,13 +1423,13 @@ snapshots:
       lightningcss-win32-arm64-msvc: 1.33.0
       lightningcss-win32-x64-msvc: 1.33.0
 
-  lru-cache@11.6.3: {}
+  lru-cache@11.6.4: {}
 
   magic-string@0.30.21:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  magic-string@1.5.1:
+  magic-string@1.5.2:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
 
@@ -1482,7 +1482,7 @@ snapshots:
 
   prettier@3.10.3: {}
 
-  proto-tailwindcss-clrs@0.0.602: {}
+  proto-tailwindcss-clrs@0.0.603: {}
 
   punycode@2.3.1: {}
 
@@ -1526,11 +1526,11 @@ snapshots:
     dependencies:
       xmlchars: 2.2.0
 
-  seroval-plugins@1.9.1(seroval@1.8.9):
+  seroval-plugins@1.9.1(seroval@1.9.5):
     dependencies:
-      seroval: 1.8.9
+      seroval: 1.9.5
 
-  seroval@1.8.9: {}
+  seroval@1.9.5: {}
 
   shell-quote@1.12.0: {}
 
@@ -1543,8 +1543,8 @@ snapshots:
   solid-js@2.0.6:
     dependencies:
       '@solidjs/signals': 2.0.6
-      seroval: 1.8.9
-      seroval-plugins: 1.9.1(seroval@1.8.9)
+      seroval: 1.9.5
+      seroval-plugins: 1.9.1(seroval@1.9.5)
 
   source-map-js@1.3.0: {}
 
@@ -1613,9 +1613,9 @@ snapshots:
 
   undici@8.14.1: {}
 
-  update-browserslist-db@1.4.0(browserslist@4.29.6):
+  update-browserslist-db@1.4.0(browserslist@4.30.0):
     dependencies:
-      browserslist: 4.29.6
+      browserslist: 4.30.0
       escalade: 3.2.0
       picocolors: 1.1.1
 
@@ -1645,7 +1645,7 @@ snapshots:
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
-      magic-string: 1.5.1
+      magic-string: 1.5.2
       obug: 3.0.0
       picomatch: 4.0.7
       std-env: 4.3.0
